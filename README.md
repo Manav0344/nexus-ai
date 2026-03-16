@@ -1,5 +1,6 @@
 # 🤖 NexusAI v2.0 — Full-Stack AI Chat Application
 
+-- Live Demo -- https://nexus-ai-manav0344s-projects.vercel.app
 A production-ready ChatGPT/Claude-style AI assistant with ALL features.
 
 ---
